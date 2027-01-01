@@ -2,7 +2,7 @@
 
 A CRM for solo freelancers. It tracks clients, projects, time and invoices, and turns that data into ready-to-paste prompts for ChatGPT, Claude or any other AI tool.
 
-**[Live site](https://promptdesk-green.vercel.app)** · [Architecture](docs/architecture.md) · [MCP setup](docs/mcp.md)
+**[Live site](https://promptdeskcrm.com)** · [Architecture](docs/architecture.md) · [MCP setup](docs/mcp.md)
 
 ![PromptDesk landing page](docs/images/landing.jpg)
 
